@@ -6,4 +6,4 @@ def average(numbers):
 
 scores = [70, 85, 90]
 
-print(f"The average is  {average(scores)}")
+print(f"The average is  {average(scores):.2f}")
