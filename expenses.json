@@ -1,0 +1,22 @@
+[
+     {
+          "item": "books",
+          "amount": 300.0
+     },
+     {
+          "item": "shoe",
+          "amount": 200.0
+     },
+     {
+          "item": "car",
+          "amount": 20000.0
+     },
+     {
+          "item": "water",
+          "amount": 30.0
+     },
+     {
+          "item": "cloth",
+          "amount": 300.0
+     }
+]
